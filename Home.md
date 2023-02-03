@@ -22,3 +22,6 @@ This saves all components to a file, the other script inserts a specified compon
 
 ### Security
 This is a collection of my basic security scripts for the OpenSecurity addon to OpenComputers
+
+### Robot
+This is a collection of any scripts for robots that I have made or will make.
