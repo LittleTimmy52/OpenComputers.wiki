@@ -5,3 +5,5 @@
 [MineOS](https://github.com/LittleTimmy52/OpenComputers/wiki/MineOS)
 
 [Security](https://github.com/LittleTimmy52/OpenComputers/wiki/Security)
+
+[Robot](https://github.com/LittleTimmy52/OpenComputers/wiki/Robot)
